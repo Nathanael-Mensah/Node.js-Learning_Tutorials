@@ -19,6 +19,7 @@
   "homepage": "https://github.com/Nathanael-Mensah/Node.js-tutorials#readme",
   "dependencies": {
     "bootstrap": "^5.3.8",
+    "express": "^5.1.0",
     "lodash": "^4.17.21"
   }
 }
